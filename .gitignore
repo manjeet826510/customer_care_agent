@@ -1,0 +1,60 @@
+# ===============================
+# Python virtual environment
+# ===============================
+.venv/
+venv/
+ENV/
+env/
+
+# ===============================
+# Environment & secrets
+# ===============================
+.env
+.bedrock_agentcore
+.bedrock_agentcore.yaml
+
+# ===============================
+# Python cache / compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===============================
+# Logs & temp files
+# ===============================
+*.log
+*.tmp
+*.cache
+
+# ===============================
+# OS-specific files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE / Editor settings
+# ===============================
+.vscode/
+.idea/
+*.swp
+
+# ===============================
+# Dependency & build artifacts
+# ===============================
+build/
+dist/
+*.egg-info/
+
+# ===============================
+# Jupyter / experiments (if any)
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Lock files (optional – choose one)
+# ===============================
+# Uncomment if you DON'T want to commit uv.lock
+# uv.lock
